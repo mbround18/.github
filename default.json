@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared Renovate preset for mbround18 repos. Managed by mbround18/github (renovate/default.json); change it there.",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigestsToSemver"]
+}
