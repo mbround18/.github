@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Automerge for mbround18 repos: non-major updates, plus any update that fixes a vulnerability (majors included). Renovate merges only once status checks pass. Managed by mbround18/github (renovate/automerge.json).",
+  "packageRules": [
+    {
+      "description": "Automerge non-major updates",
+      "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest", "lockFileMaintenance"],
+      "automerge": true
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "automerge": true
+  }
+}
