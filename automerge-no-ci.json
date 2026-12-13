@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "For repos with GitHub Actions turned off: automerge without waiting for status checks, since none will run. Managed by mbround18/github (renovate/automerge-no-ci.json).",
+  "ignoreTests": true
+}
